@@ -1,0 +1,8 @@
+build/
+gallery_server
+gallery_watchman
+gallery_visitor
+gallery_observer
+*.log
+*.o
+*.d
