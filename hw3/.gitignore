@@ -1,0 +1,10 @@
+build/
+gallery_4_5
+gallery_6
+gallery_7_8_watchman
+gallery_7_8_visitor
+gallery_9_watchman
+gallery_9_visitor
+*.log
+*.o
+*.d
